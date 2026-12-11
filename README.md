@@ -64,5 +64,102 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PricingArchive is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://pricingarchive.com
+PricingArchive provides a free public API that tracks software and subscription price changes over time from popular providers. It aggregates historical pricing data, offering endpoints to query past and upcoming price adjustments for services such as streaming, productivity suites, and cloud platforms. The service aims to help consumers and developers monitor subscription cost trends and receive alerts about upcoming changes.
+
+**Areas:** Company · Pricing · Subscription · API · Data
+
+## PricingArchive on APIs.io
+
+Everything profiled for PricingArchive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pricingarchive-com/](https://apis.io/providers/pricingarchive-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [PricingArchive API](https://apis.io/apis/pricingarchive-com/pricingarchive-api/) — Public API providing access to historical subscription pricing data and upcoming price changes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PricingArchive Authentication](https://apis.io/security/pricingarchive-com/pricingarchive-com-authentication/)
+- [PricingArchive Domain Security](https://apis.io/security/pricingarchive-com/pricingarchive-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PricingArchive Plans Pricing](https://apis.io/plans/pricingarchive-com/pricingarchive-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [PricingArchive Rate Limits](https://apis.io/rate-limits/pricingarchive-com/pricingarchive-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pricingarchive.com)
+- [Documentation](https://pricingarchive.com/changes/api/docs/)
+- [Terms of service](https://pricingarchive.com/terms/)
+- [Privacy policy](https://pricingarchive.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 23.2** — emerging · rubric 0.27.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 34.7 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 40.0 |
+
+**Agent readiness 11.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pricingarchive-com/](https://apis.io/providers/pricingarchive-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PricingArchive: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pricingarchive-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
